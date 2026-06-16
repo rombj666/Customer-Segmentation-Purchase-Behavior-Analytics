@@ -1,0 +1,11 @@
+metric,value
+total_revenue,8887208.894
+total_orders,18532.0
+total_products_sold,5152002.0
+unique_customers,4338.0
+unique_countries,37.0
+average_order_value,479.56016047917115
+average_spend_per_customer,2048.688080682342
+average_order_frequency_per_customer,4.272014753342554
+one_time_customers,1493.0
+repeat_customers,2845.0
